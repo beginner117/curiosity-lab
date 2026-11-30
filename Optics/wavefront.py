@@ -94,5 +94,5 @@ plt.imshow(np.abs(E_bright)**2)
 plt.title("Bright Port Intensity")
 plt.colorbar()
 
-plt.tight_layout()
+
 plt.show()
